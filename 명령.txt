@@ -1,0 +1,44 @@
+* 노트북lm
+https://developers.naver.com/products/service-api/datalab/datalab.md
+https://developers.naver.com/docs/serviceapi/datalab/shopping/shopping.md#%EC%87%BC%ED%95%91%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B0%9C%EC%9A%94
+https://developers.naver.com/docs/common/openapiguide/apilist.md#%EB%B9%84%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%A9%EC%8B%9D-%EC%98%A4%ED%94%88-api
+https://developers.naver.com/docs/serviceapi/search/shopping/shopping.md#%EC%87%BC%ED%95%91
+
+https://developers.naver.com/docs/common/openapiguide/apilist.md
+https://developers.naver.com/docs/common/openapiguide/appregister.md
+https://developers.naver.com/docs/common/openapiguide/appconf.md
+https://developers.naver.com/docs/common/openapiguide/apiterms.md
+https://developers.naver.com/docs/common/openapiguide/apicall.md
+https://developers.naver.com/docs/common/openapiguide/errorcode.md
+
+네이버 비로그인 방식 오픈 API를 사용해서 블로그, 카페, 플레이스, 뉴스 데이터를 수집하고, 검색어트렌드, 쇼핑인사이트를 수집하는 파이선코드를 작성해줘
+
+naver
+client id:rXGdFE9IWfRBuqUPJLUm
+client secret:PMYXJCu3GD
+
+* 안티그래비티
+https://www.youtube.com/watch?v=C8WxCXHSiko
+
+
+다음 문서를 가져와서 해당 폴더 하위에 docs 폴더를 생성하고 마크다운 파일로 저장할 것 최대한 자세하게 API 구현을 바로 할 수 있게 요약하지 말고 그대로 정리해서 작성하고
+데이터랩, 개발가이드, 비로그인 방식 API, 검색 문서 가져와서 마크다운으로 정리할 것
+https://developers.naver.com/products/service-api/datalab/datalab.md
+https://developers.naver.com/docs/serviceapi/datalab/shopping/shopping.md#%EC%87%BC%ED%95%91%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B0%9C%EC%9A%94
+https://developers.naver.com/docs/common/openapiguide/apilist.md#%EB%B9%84%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%A9%EC%8B%9D-%EC%98%A4%ED%94%88-api
+https://developers.naver.com/docs/serviceapi/search/shopping/shopping.md#%EC%87%BC%ED%95%91
+
+
+각 문서를 원본 링크에서 최대한 자세하게 각각 문서가 50줄 이상으로 API 구현을 바로 할 수 있게 요약하지 말고 그대로 정리해서 작성할 것
+
+docs의 문서를 가져와서 지난 1년간의 일자별 쇼핑트렌드를 수집하고 확인하는 작업을 할 수 있는 작업지시서를 마크다운 형태로 작성할 것
+
+
+
+
+docs의 문서를 가져와서 지금까지 작성한 내용을 바탕으로 다음 내용에 대한 작업지시서 파일을 마크다운 파일로 작성할 것
+streamlit 대시보드 생성하고 시각화는 plotly 를 사용 키워드를 검색어로 넣어 트랜드를 찾아 검색해서 비교할 수 있게 할 것
+검색된 키워드와 관련된 기초 EDA를 포함하도록 탭과 메뉴를 구성하고 표와 그래프 각각 5가지 이상 구현할 것
+네이버 쇼핑, 블로그, 카페, 뉴스의 경우 목록에서 링크를 클릭해서 이동할 수 있게 하고 목록 수가 많으면 페이징으로 이동해서 볼 수 있게 할 것
+
+Local URL: http://localhost:8502
